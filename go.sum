@@ -13,8 +13,6 @@ github.com/containerd/console v1.0.4/go.mod h1:YynlIjWYF8myEu6sdkwKIvGQq+cOckRm6
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/duke-git/lancet/v2 v2.3.0 h1:Ztie0qOnC4QgGYYqmpmQxbxkPcm54kqFXj1bwhiV8zg=
 github.com/duke-git/lancet/v2 v2.3.0/go.mod h1:zGa2R4xswg6EG9I6WnyubDbFO/+A/RROxIbXcwryTsc=
-github.com/fzdwx/infinite v0.12.2-0.20240318142445-ff5fb888368b h1:bKIygPcCN2sruWOGNaEZsbySHHcviDdAkPXpFI/aINQ=
-github.com/fzdwx/infinite v0.12.2-0.20240318142445-ff5fb888368b/go.mod h1:E9FkHsxznwvU0qY+qZLe+6G7zAy3K6aQWeiTTleQc0E=
 github.com/fzdwx/iter v0.0.0-20230929014346-be73f708fd5a h1:3fcXq+rtAYZf3ZeFrfB3v64/3IgkF5zTgfdd5ghpiug=
 github.com/fzdwx/iter v0.0.0-20230929014346-be73f708fd5a/go.mod h1:Z3Qmt8lMUUP2dyDnzDSOLJwL3jBG/SuX/dnGcm30f/U=
 github.com/kylelemons/godebug v1.1.0 h1:RPNrshWIDI6G2gRW9EHilWtl7Z6Sb1BR0xunSBf0SNc=
@@ -45,6 +43,8 @@ github.com/rotisserie/eris v0.5.4/go.mod h1:Z/kgYTJiJtocxCbFfvRmO+QejApzG6zpyky9
 github.com/sahilm/fuzzy v0.1.1 h1:ceu5RHF8DGgoi+/dR5PsECjCDH1BE3Fnmpo7aVXOdRA=
 github.com/sahilm/fuzzy v0.1.1/go.mod h1:VFvziUEIMCrT6A6tw2RFIXPXXmzXbOsSHF0DOI8ZK9Y=
 github.com/stretchr/testify v1.8.2 h1:+h33VjcLVPDHtOdpUCuF+7gSuG3yGIftsP1YvFihtJ8=
+github.com/zhyipeng/infinite v0.0.0-20240319073900-7fc4b7dee211 h1:DGvbyCUdWOcHXreG6ZAvz8CHSPszt0fh/lC0au43dIc=
+github.com/zhyipeng/infinite v0.0.0-20240319073900-7fc4b7dee211/go.mod h1:E9FkHsxznwvU0qY+qZLe+6G7zAy3K6aQWeiTTleQc0E=
 golang.org/x/exp v0.0.0-20240222234643-814bf88cf225 h1:LfspQV/FYTatPTr/3HzIcmiUFH7PGP+OQ6mgDYo3yuQ=
 golang.org/x/exp v0.0.0-20240222234643-814bf88cf225/go.mod h1:CxmFvTBINI24O/j8iY7H1xHzx2i4OsyguNBmN/uPtqc=
 golang.org/x/sync v0.6.0 h1:5BMeUDZ7vkXGfEr1x9B4bRcTH4lpkTkpdh0T/J+qjbQ=

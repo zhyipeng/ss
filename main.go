@@ -49,6 +49,7 @@ func main() {
 	)
 	selectedIndex, err := infinite.NewSingleSelect(
 		servers,
+		singleselect.WithDefaultFiltering(),
 		singleselect.WithKeyBinding(selectKeymap),
 		singleselect.WithPageSize(10),
 	).Display("ssh")

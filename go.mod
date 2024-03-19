@@ -32,3 +32,5 @@ require (
 	golang.org/x/term v0.18.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
 )
+
+replace github.com/fzdwx/infinite v0.12.2-0.20240318142445-ff5fb888368b => github.com/zhyipeng/infinite v0.0.0-20240319073900-7fc4b7dee211
